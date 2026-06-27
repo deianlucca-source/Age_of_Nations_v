@@ -1,0 +1,10 @@
+body{margin:0;background:#0d1117;color:#fff;font-family:Arial}
+.screen{display:none;height:100vh}.active{display:flex}
+#menu{flex-direction:column;justify-content:center;align-items:center;gap:12px}
+button{padding:12px 22px;background:#1f6feb;color:#fff;border:0;border-radius:8px;cursor:pointer}
+#select{position:relative}
+.top{position:absolute;top:0;left:0;right:0;height:50px;background:#111;display:flex;align-items:center;padding-left:15px}
+#map{flex:1;display:flex;justify-content:center;align-items:center;font-size:80px;width:100%}
+#panel{position:absolute;right:0;top:50px;width:300px;bottom:0;background:#161b22;padding:15px}
+header{display:flex;gap:6px;padding:8px;background:#111;flex-wrap:wrap}
+.world{display:flex;justify-content:center;align-items:center;height:calc(100vh - 60px);font-size:40px}
